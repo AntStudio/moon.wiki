@@ -1,3 +1,4 @@
+# 配置步骤
 1.git clone下载代码
 
 2.mvn clean package 编译打包代码
