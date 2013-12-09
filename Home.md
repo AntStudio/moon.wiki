@@ -1,6 +1,6 @@
 ## Dev Setup
   
-  * Clone project into local, 
+ * Clone project into local, 
 
    ```
     git clone git@github.com:AntStudio/moon.git
