@@ -1,3 +1,6 @@
+## Moon
+   Quick develop platform for Java Web
+
 ## Dev Setup
   
  * Clone project into local, 
@@ -17,7 +20,7 @@
 
  *  Right click the moon project--> Properties-->Project Facets
 
-    select Dynamic Web Module-->click OK button
+       select Dynamic Web Module-->click OK button
  
  * Remove the WebContent or WebRoot folder under the Moon root folder
   
