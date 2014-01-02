@@ -15,7 +15,15 @@
  * Import project into eclipse
    right click on the 'Project Explorer', then select import-->Existing Projects into Workspace-->select the moon project path
 
+ *  Right click the moon project--> Properties-->Project Facets
+
+    select Dynamic Web Module-->click OK button
+ 
+ * Remove the WebContent or WebRoot folder under the Moon root folder
+  
  * Right click the moon project--> Properties-->Deployment Assembly
-   click add button --> Java Build Path Entries --> Maven dependencies
+
+   - click add button --> Java Build Path Entries --> Maven dependencies
+   - select the WebRoot or WebContent, then remove it
 
  * Then add to server,and run moon,go to http://localhost:8080/moon
