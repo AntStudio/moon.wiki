@@ -36,7 +36,23 @@ public T get(Long id);
 public T load(Long id);
         
 ```
-The _get_ method is for fetch domain object from the [[domain cache]], if not existed in the cache, then would call _load_ to fetch and add into cache with domain model key
+The <code>get</code> method is for fetch domain object from the [[domain cache]], if not existed in the cache, then would call <code>load</code> to fetch and add into cache with domain model key
 
 #### ModelLoader
-This interface use to fetch the domain when not exist in cache. Must implement the _loadModel_ method, In Moon,it can just direct call the <code>BaseService.load()</code>
+This interface use to fetch the domain when not exist in cache. Must implement the <code>loadModel</code> method, In Moon,it can just direct call the <code>BaseService.load()</code> . In Moon, the domain service also can be treated as the domain loader, so the domain service should be implement the <code>ModelLoader</code> interface.
+
+#### [BaseRepository<T>](https://github.com/AntStudio/moon/blob/master/src/main/java/org/antstudio/rbac/repository/BaseRepository.java)
+
+BaseRepository provide some common method for domain repository.contains:
+
+```
+public T get(Long id);
+	
+public Long save(T domain);
+	
+public Long update(T domain,String...columns);
+	
+public Long delete(Long id);
+```
+If a doamin repository extend this, there no need anything in java code side. Only need add the correspondence sql statement in the mybatis mapper.
+In Moon,All the repositories extend from BaseRepository
