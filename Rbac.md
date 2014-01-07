@@ -20,4 +20,9 @@ user/delete      | delete
     
 ```
 
-#### [BaseEventHandler]
+Note:there default use class name (first lower case) and operation as topic
+#### [BaseEventHandler](https://github.com/AntStudio/moon/blob/master/src/main/java/org/antstudio/base/domain/eventhandler/BaseEventHandler.java)
+
+BaseEventHandler would register the handler for the topic what basedomain send(save/update/delete), the EventHandler of domain should extend this class and override the save/update/delete method.
+
+Example: reference the [User Domain](https://github.com/AntStudio/moon/blob/master/src/main/java/org/antstudio/rbac/domain/User.java)
