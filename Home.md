@@ -1,5 +1,6 @@
 ## Moon
-   Quick develop platform for Java Web
+   Quick develop platform for Java Web. Based on Spring MVC + Mybatis framework,contains the rbac,
+[auto code](https://github.com/gavincook/autocode),[Easy Validation](https://github.com/AntStudio/easyvalidation),[Web Component](https://github.com/AntStudio/webcomponent) and so on
 
 ## Dev Setup
   
@@ -30,3 +31,6 @@
    - select the WebRoot or WebContent, then remove it
 
  * Then add to server,and run moon,go to http://localhost:8080/moon
+
+## Develop Refrence
+   [[Rbac]]
