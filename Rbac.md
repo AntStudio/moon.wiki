@@ -37,3 +37,6 @@ public T load(Long id);
         
 ```
 The _get_ method is for fetch domain object from the [[domain cache]], if not existed in the cache, then would call _load_ to fetch and add into cache with domain model key
+
+#### ModelLoader
+This interface use to fetch the domain when not exist in cache. Must implement the _loadModel_ method, In Moon,it can just direct call the <code>BaseService.load()</code>
