@@ -1,6 +1,7 @@
 Moon Rbac use DDD Pattern, it support the menu,role,user and permission
 it provide some base class to do some generic things.
 
+## generic Class
 #### [BaseDomain](https://github.com/AntStudio/moon/blob/master/src/main/java/org/antstudio/base/domain/BaseDomain.java)
 
 
@@ -56,3 +57,21 @@ public Long delete(Long id);
 ```
 If a doamin repository extend this, there no need anything in java code side. Only need add the correspondence sql statement in the mybatis mapper.
 In Moon,All the repositories extend from BaseRepository
+
+## code structure
+For one domain,there should has follow things:
+
+#### Domain Class
+* In this class,should contains the properties which belong to current domain. 
+* should annotated with @Model, so that the domain container would recognize them
+* should extends from <code>BaseDomain</code>(What we talk above)
+
+#### Domain Event
+* should annotated with <code>@Introduce("message")</code>
+* define the event message sender method.which should annotated with <code>@Send(topic)</code>, eg:
+```
+@Send("user/get")
+public DomainMessage getUser(Long id){
+    return new DomainMessage(id);
+}
+```
