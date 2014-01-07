@@ -26,3 +26,14 @@ Note:there default use class name (first lower case) and operation as topic
 BaseEventHandler would register the handler for the topic what basedomain send(save/update/delete), the EventHandler of domain should extend this class and override the save/update/delete method.
 
 Example: reference the [User Domain](https://github.com/AntStudio/moon/blob/master/src/main/java/org/antstudio/rbac/domain/User.java)
+
+#### [BaseService<T>](https://github.com/AntStudio/moon/blob/master/src/main/java/org/antstudio/rbac/service/BaseService.java)
+
+BaseService provide two methods:
+```
+public T get(Long id);
+
+public T load(Long id);
+        
+```
+The _get_ method is for fetch domain object from the [[domain cache]], if not existed in the cache, then would call _load_ to fetch and add into cache with domain model key
