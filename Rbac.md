@@ -58,8 +58,8 @@ public Long delete(Long id);
 If a doamin repository extend this, there no need anything in java code side. Only need add the correspondence sql statement in the mybatis mapper.
 In Moon,All the repositories extend from BaseRepository
 
-## code structure
-For one domain,there should has follow things:
+## Code Structure
+For one domain,Moon has follow things,which in ddd+cqrs pattern. developer can change to any pattern when use moon ,there just the default pattern in Moon.there should has follow things:
 
 #### Domain Class
 * In this class,should contains the properties which belong to current domain. 
