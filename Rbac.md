@@ -84,11 +84,6 @@ public DomainMessage getUser(Long id){
 * In Moon,Domain Service should implement the <code>ModelLoader</code> . so that the service can be treated as domain loader
 * Domain Service should extend from the BaseService. and make the <code>get(id)</code> method with annation <code>@OnEvent(xxx/get)</code> .(sometimes,one domain object may need get another domain object, so send an event to get,each domain service should handle this topic message)
 
-#### Domain Repository
-* should be annotated with <code>@Repository</code>
-* should extend from <code>BaseRepository<T></code> .(the T should be the domain class)
-* There no need any imlement for domain Repository interface. the MyBatis would auto do these works.
-
 #### Mybatis Mapper
 * Mapper contains a serious of sql statement that used by repository to persistent data
 * Each sql block should has a id property,which should be same with the caller method name. For More about MyBatis,look [here](http://mybatis.github.io/mybatis-3/zh/index.html)
