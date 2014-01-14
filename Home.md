@@ -30,7 +30,7 @@
    - click add button --> Java Build Path Entries --> Maven dependencies
    - select the WebRoot or WebContent, then remove it
 
- * Then add to server,and run moon,go to http://localhost:8080/moon
+ * Then add to server,and run moon,go to http://localhost:8080/moon/index
 
 ## Develop Refrence
    [[Rbac]]
