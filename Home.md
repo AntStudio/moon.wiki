@@ -28,6 +28,7 @@
  * Right click the moon project--> Properties-->Deployment Assembly
 
    - click add button --> Java Build Path Entries --> Maven dependencies
+   - click add button --> add folder --> select the src/main/webapp--> click finish button, then this would has an entry for src/main/webapp, if it deploy path not the '/',change it to '/'
    - select the WebRoot or WebContent, then remove it
 
  * Then add to server,and run moon,go to http://localhost:8080/moon/index
