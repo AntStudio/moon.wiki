@@ -3,7 +3,7 @@
   参看:http://www.cnblogs.com/dcba1112/archive/2011/05/01/2033805.html
 * 安装github的运行的环境，
   参看:https://help.github.com/articles/set-up-git
-* 了解一些关于使用git客户端的命令，
+* 了解一些关于使用git客户端的命令，http://dfdf
   参看:http://blog.csdn.net/gemmem/article/details/7290125
 
 # 部署项目
