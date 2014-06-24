@@ -15,5 +15,5 @@
 5. moon使用mysql数据库,请到本地的数据库里面创建一个空的数据库。
 6. 在eclipse里面导入该项目，到 ..\moon\src\main\webapp\WEB-INF\config里面修改DBPool.properties,配置自己本地的数据库信息。
 7. 最后再把项目部署到tomcat里面,在moon项目上面右击选择Properties,打开配置窗口，配置发布的路径及jar包，如下图。
-  ![配置图片不可见](http://b335.photo.store.qq.com/psb?/V13ALd7T3piPgv/P9rHbUXudWq6XIk*zQBXKT4OErPEuHy4X0EEPmORHE8!/b/dKyArsfhHwAA&bo=zQOAAgAAAAABAGs!&rf=viewer_4)
+  ![847](https://cloud.githubusercontent.com/assets/5526657/3368512/6c1cd1cc-fb75-11e3-8a10-af13be9b9443.jpg)
   (eclipse配置tomcat参看:http://jingyan.baidu.com/article/ca2d939dd90183eb6d31ce79.html)
