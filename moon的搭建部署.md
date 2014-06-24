@@ -4,6 +4,7 @@
 * MySQL 5
 * maven
 * git客户端
+* tomcat 6+
 
 ### 参考资料
 * 在本地安装好maven的环境并配置到eclipse:http://www.cnblogs.com/dcba1112/archive/2011/05/01/2033805.html
