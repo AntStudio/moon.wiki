@@ -17,3 +17,7 @@
 7. 最后再把项目部署到tomcat里面,在moon项目上面右击选择Properties,打开配置窗口，配置发布的路径及jar包，如下图。
   ![847](https://cloud.githubusercontent.com/assets/5526657/3368512/6c1cd1cc-fb75-11e3-8a10-af13be9b9443.jpg)
   (eclipse配置tomcat参看:http://jingyan.baidu.com/article/ca2d939dd90183eb6d31ce79.html)
+
+### 启动项目
+* 在eclipse里面,把moon配置到tomcat,然后启动tomcat。
+* 当tomcat启动完成后，到浏览器里面，访问: http://localhost:8080/moon/index  便可以看到moon的首页进行登陆。
