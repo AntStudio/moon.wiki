@@ -1,4 +1,4 @@
-# 准备工作
+### 准备工作
 * 在本地安装好maven的环境并配置到eclipse，
   参看:http://www.cnblogs.com/dcba1112/archive/2011/05/01/2033805.html
 * 安装github的运行的环境，
@@ -6,8 +6,8 @@
 * 了解一些关于使用git客户端的命令，
   参看:http://blog.csdn.net/gemmem/article/details/7290125
 
-# 部署项目
-1. 前往moon的网络地址(https://github.com/AntStudio/moon),到右下角复制moon项目的git仓库地址(在https的下面)。
+### 部署项目
+1. 前往moon的网络地址(https://github.com/AntStudio/moon ),到右下角复制moon项目的git仓库地址(在https的下面)。
 2. 打开本地git客户端的命令行，执行命令，git clone https://github.com/AntStudio/moon.git
 3. 此时在当前目录下面便生成了一个moon的文件夹，这就表示项目已经被clone到本地了。
    然后进行该项目的根目录，执行，mvn eclipse:eclipse 把git项目转化为eclipse可以识别处理的项目。
