@@ -9,8 +9,8 @@ Moon是一个快速的Web二次开发平台，使用Spring mvc + MyBatis作为�
  * 3. 数据字典
  * 4. 日志管理
  * 5. moon标签
- * 6. 页面组件(https://github.com/AntStudio/webcomponent)
- * 7. easyValidate验证插件 (https://github.com/AntStudio/easyValidation)
+ * 6. [页面组件](https://github.com/AntStudio/webcomponent)
+ * 7. [easyValidate验证插件](https://github.com/AntStudio/easyValidation)
 
 ### 未来的Moon
  * 1. 模块化Moon，将Moon组件化
